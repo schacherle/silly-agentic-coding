@@ -61,4 +61,5 @@ python3 build.py --check
 When invoking an agent, mount its compiled monolithic prompt markdown file as a system prompt instruction:
 - For daily autonomous repository maintenance and small cleanups: use `agents/<agent-name>.md` (e.g., [steward.md](./agents/steward.md)).
 - For targeted multi-file deep refactoring and code health tasks: use `agents_bulk/<agent-name>.md` (e.g., [steward.md](./agents_bulk/steward.md)).
+- For Google Stitch Loop runs (concise title + objective derived from bulk agents): use `loops/<agent-name>.md` (see [loops/README.md](./loops/README.md)).
 
